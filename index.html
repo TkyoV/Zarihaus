@@ -324,30 +324,60 @@ body:before,body:after{animation:none!important}
 .lite *,.lite *:before,.lite *:after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;filter:none!important}
 .lite body:before,.lite body:after,.lite .hero-floating-chip,.lite .showcase-chat,.lite .sales-gif-sticker,.lite .motion-stickers span,.lite .about-showcase:before,.lite .product-theatre:before{animation:none!important}
 .lite .review-light{display:none!important}
+</style><style id="pages">
+.view{display:none}.view.active{display:block}
+.tvbar{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);transform:translateX(-50%);z-index:9990;display:flex;gap:4px;padding:7px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.tvbar a{color:#f5efe7;text-decoration:none;display:grid;justify-items:center;gap:3px;min-width:78px;padding:9px 12px;border-radius:999px;font:600 12px "DM Sans",sans-serif;transition:background .3s}
+.tvbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tvbar a.on{background:var(--accent);color:#1a130c;box-shadow:0 0 18px rgba(216,185,155,.55)}
+header{justify-content:center}
+body{padding-bottom:110px}
+#back-to-top-z{bottom:110px!important}
+/* speaker scroll landing */
+.stage{height:420vh;position:relative}
+.stage-sticky{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+.stage-title{position:absolute;top:84px;left:0;right:0;text-align:center;font:700 clamp(30px,9vw,64px)/1 "Playfair Display",serif;letter-spacing:.14em;color:var(--accent);opacity:.9}
+.stage-copy{position:absolute;left:6%;right:6%;max-width:520px;opacity:0;transition:opacity .5s,transform .5s;transform:translateY(14px);z-index:3}
+.stage-copy.on{opacity:1;transform:none}
+.stage-copy.c1{top:24%}.stage-copy.c2{top:22%}.stage-copy.c3{bottom:22%;left:auto;text-align:right}.stage-copy.c4{bottom:20%}
+.stage-copy h1{font-size:clamp(34px,9vw,60px);margin:14px 0}.stage-copy b{font:600 clamp(22px,6vw,34px)/1.2 "Playfair Display",serif;display:block;margin-bottom:8px}
+.stage-copy p{color:var(--muted);line-height:1.7;margin:0 0 18px}
+.spkr{position:absolute;left:50%;top:52%;width:min(70vw,300px);height:min(40vw,170px);margin:-85px 0 0 -150px;transform:translate3d(var(--x,34vw),var(--y,0),0) rotate(var(--r,-14deg)) scale(var(--s,.9));will-change:transform;z-index:2}
+.spkr-body{position:absolute;inset:0;border-radius:18px;background:linear-gradient(160deg,#2c2924,#12100e);border:1px solid #4a4238;display:flex;align-items:center;justify-content:space-around;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.spkr .handle{position:absolute;left:30%;right:30%;top:-16px;height:18px;border:5px solid #4a4238;border-bottom:0;border-radius:14px 14px 0 0}
+.spkr .cone{width:38%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--accent) 0 14%,#0b0a09 16% 52%,#2a2621 54% 62%,#0b0a09 64%);transform:scale(var(--pulse,1))}
+.spkr-wave{position:absolute;inset:-18px;pointer-events:none;opacity:var(--wave,0)}
+.spkr-wave s{position:absolute;inset:0;border-radius:26px;border:2px solid var(--accent);opacity:.5}
+.spkr-wave s:nth-child(2){inset:-14px;opacity:.3}.spkr-wave s:nth-child(3){inset:-28px;opacity:.15}
+.spkr-parts u{position:absolute;width:28px;height:28px;border-radius:50%;border:2px solid var(--accent);opacity:var(--parts,0)}
+.spkr-parts .p1{left:-30px;top:-10px;transform:translate(calc(var(--parts,0)*-24px),calc(var(--parts,0)*-14px))}
+.spkr-parts .p2{right:-30px;top:-14px;transform:translate(calc(var(--parts,0)*24px),calc(var(--parts,0)*-18px))}
+.spkr-parts .p3{left:46%;bottom:-30px;transform:translateY(calc(var(--parts,0)*22px))}
+@media(prefers-reduced-motion:reduce){.stage{height:auto}.stage-sticky{position:relative;height:auto;padding:110px 6% 60px;display:block}.stage-copy,.spkr{position:relative;opacity:1;transform:none;left:auto;right:auto;top:auto;bottom:auto;margin:20px auto}.stage-title{position:relative;top:auto}}
+.lite .tvbar{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(40,36,32,.92)}
 </style></head>
 <body>
 <div id="site-loader" aria-label="Loading Zarihaus"><div class="loader-content"><div class="loader-logo">ZARIHAUS</div><div class="loader-line"><span></span></div><p>STYLE · QUALITY · YOU</p></div></div>
 
-<header>
-  <a class="logo" href="#home">ZARIHAUS</a>
-  <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#contact">Contact</a></nav>
-</header>
+<header><a class="logo" href="#home">ZARIHAUS</a></header>
 
 <main>
-<section class="hero" id="home">
-  <div class="hero-copy"><div class="eyebrow">Tech · Home · Everyday finds</div><h1>Everything You Need.<br><span>All in One Place.</span></h1><p>From clever gadgets to useful home essentials, discover everyday products chosen to make life simpler — all in one easy shop.</p><a class="btn" href="#shop">Explore the Shop &nbsp; →</a></div>
-  <div class="hero-image hero-motion" role="img" aria-label="Everyday technology and useful products">
-    <video class="hero-video" muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=70" data-src="assets/hero.mp4" aria-hidden="true"></video>
-    <div class="hero-video-shade" aria-hidden="true"></div>
-    <div class="hero-floating-chip chip-one" aria-hidden="true"><span class="chip-spark">✦</span> Everyday upgrades</div>
-    <div class="hero-floating-chip chip-two" aria-hidden="true"><span class="chip-pulse"></span> Made for your life</div>
-    <div class="hero-corner-label" aria-hidden="true"><span>THE ZARIHAUS EDIT</span><b>Discover something better ↗</b></div>
+<div class="view" id="v-home"><div class="hero-image" aria-hidden="true" style="display:none"></div><section class="view-wrap home-land" id="landing" aria-label="Zarihaus gadget landing">
+  <div class="stage" id="stage">
+    <div class="stage-sticky">
+      <div class="stage-title" aria-hidden="true">ZARIHAUS</div>
+      <div class="stage-copy c1"><div class="eyebrow">Tech · Home · Everyday finds</div><h1>Everything You Need.<br><span>All in One Place.</span></h1><p>Clever gadgets and useful home essentials, chosen to make life simpler.</p></div>
+      <div class="stage-copy c2"><b>Sound that fills the room</b><p>Compact, clear and made for everyday life.</p></div>
+      <div class="stage-copy c3"><b>Feel every beat</b><p>Deep bass you can see and feel.</p></div>
+      <div class="stage-copy c4"><b>Ready when you are</b><p>Order easily on WhatsApp. Fast shipping across India.</p><a class="btn" href="#shop">Explore the Shop &nbsp; →</a></div>
+      <div class="spkr" id="spkr" aria-hidden="true">
+        <div class="spkr-body"><i class="cone l"></i><i class="cone r"></i><b class="handle"></b></div>
+        <div class="spkr-wave"><s></s><s></s><s></s></div>
+        <div class="spkr-parts"><u class="p1"></u><u class="p2"></u><u class="p3"></u></div>
+      </div>
+    </div>
   </div>
-</section>
-
-
-
-<section class="about" id="about">
+</section><section class="about" id="about">
   <div class="reveal"><div class="eyebrow">Our story</div><h2>More Than Just Products</h2><p>Zarihaus is an all-in-one shop for useful finds across tech, home, personal accessories and everyday life. We keep shopping simple with clear product details, straightforward offers and friendly support.</p><a class="btn" href="#benefits">Discover Our Values →</a><div class="point-list"><div class="point"><strong>01</strong> Carefully selected products</div><div class="point"><strong>02</strong> Clear product information</div><div class="point"><strong>03</strong> Friendly customer support</div></div></div>
   <div class="product-theatre reveal" aria-label="Interactive Zarihaus product carousel">
     <div class="theatre-head"><div><div class="theatre-kicker">THE ZARIHAUS EDIT</div><h3>Explore the collection</h3></div><p>Swipe or use the arrows to discover each product.</p></div>
@@ -355,11 +385,10 @@ body:before,body:after{animation:none!important}
     <div class="theatre-controls"><button class="theatre-arrow" id="theatre-prev" type="button" aria-label="Previous product">←</button><div class="theatre-dots" id="theatre-dots" aria-label="Choose a product"></div><button class="theatre-arrow" id="theatre-next" type="button" aria-label="Next product">→</button></div>
     <p class="theatre-hint">SWIPE · EXPLORE · ORDER</p>
   </div>
-</section>
-
-<section class="shop" id="shop">
-  <div class="section-heading reveal"><div><div class="eyebrow">THE ZARIHAUS OFFERS</div><h2>Featured Products</h2><p>Explore practical finds from different categories. Swipe through products on your phone, then order securely through WhatsApp.</p></div><button class="btn" type="button" id="open-order">Make an Enquiry →</button></div>
-  <section class="review-hub reveal" id="reviews" aria-labelledby="reviews-title">
+</section><section class="band">
+  <div class="reveal"><div class="eyebrow">A note from our brand</div><p class="quote">“Good style is personal. Great service should be simple.”</p><p>— The Zarihaus team</p></div>
+</section></div>
+<div class="view" id="v-shop"><section class="shop" id="shop"><div class="section-heading reveal"><div><div class="eyebrow">THE ZARIHAUS OFFERS</div><h2>Featured Products</h2><p>Explore practical finds from different categories. Swipe through products on your phone, then order securely through WhatsApp.</p></div><button class="btn" type="button" id="open-order">Make an Enquiry →</button></div></section><section class="review-hub reveal" id="reviews" aria-labelledby="reviews-title">
     <div class="review-light review-light-one"></div><div class="review-light review-light-two"></div>
     <div class="review-hub-head"><div><div class="eyebrow">REAL EXPERIENCES · YOUR VOICE</div><h3 id="reviews-title">Your words make us better.</h3><p>Have you shopped with Zarihaus? Leave a rating and tell others about your experience.</p></div><div class="rating-stamp"><strong>★★★★★</strong><span>Customer feedback</span><small id="review-count">Be the first to review</small></div></div>
     <div class="review-layout"><form class="review-form" id="customer-review-form">
@@ -368,24 +397,14 @@ body:before,body:after{animation:none!important}
       <label for="review-message">Your review</label><textarea id="review-message" rows="4" maxlength="700" required placeholder="What did you like? Tell us about the product or service..."></textarea>
       <button class="btn review-submit" type="submit">Post your review <span>↗</span></button><p class="review-privacy" id="review-status" aria-live="polite">Reviews are saved on this device for now. Cloudflare sharing needs a connected backend.</p>
     </form></div>
-  </section>
-  <div class="product-grid" id="products"></div>
-  
-<!-- Removed the incorrect screenshot-based glass gallery. Product cards open their own detail pages. -->
-<section id="benefits">
+  </section><section class="shop" id="products-wrap"><div class="product-grid" id="products"></div></section><section id="benefits">
   <div class="reveal"><div class="eyebrow">The Zarihaus promise</div><h2>Shopping, Made Simpler.</h2><p>Use this section to explain what makes your store special. Edit these sample statements before publishing.</p></div>
   <div class="cards">
     <article class="info-card reveal"><div class="number">01 / QUALITY</div><h3>Thoughtful Selection</h3><p>Choose products that meet your standards and describe them honestly.</p></article>
     <article class="info-card reveal"><div class="number">02 / SERVICE</div><h3>Here to Help</h3><p>Make it easy for customers to ask questions before placing an order.</p></article>
     <article class="info-card reveal"><div class="number">03 / CLARITY</div><h3>Clear Information</h3><p>Show prices, delivery expectations, and return terms before customers buy.</p></article>
   </div>
-</section>
-
-<section class="band">
-  <div class="reveal"><div class="eyebrow">A note from our brand</div><p class="quote">“Good style is personal. Great service should be simple.”</p><p>— The Zarihaus team</p></div>
-</section>
-
-<dialog id="order-modal" aria-labelledby="order-title">
+</section><dialog id="order-modal" aria-labelledby="order-title">
   <button class="modal-close" type="button" id="close-order" aria-label="Close order form">×</button><div class="split">
     <div class="reveal"><div class="eyebrow">Quick & easy ordering</div><h2 id="order-title">Place Your Order.</h2><p>Enter your contact details and complete delivery address. Your order message will be prepared in WhatsApp for you to review and send.</p><div class="notice">Please check your phone number and PIN code before sending. An order is confirmed only after Zarihaus replies.</div></div>
     <form class="form reveal" id="enquiry-form">
@@ -403,9 +422,8 @@ body:before,body:after{animation:none!important}
       <button type="submit">Continue to WhatsApp →</button><p class="status" id="form-status" aria-live="polite"></p>
     </form>
   </div>
-</dialog>
-
-<section id="faq" class="shop">
+</dialog></div>
+<div class="view" id="v-info"><section id="faq" class="shop">
   <div class="reveal"><div class="eyebrow">Need to know</div><h2>Frequently Asked Questions</h2><p>Sample answers only. Replace them with your actual store policies before launch.</p></div>
   <div class="reveal">
     <details class="faq-item"><summary>How do I place an order?</summary><p>Contact us with the product name and quantity. We will confirm availability, final price, delivery options, and payment instructions directly.</p></details>
@@ -414,23 +432,15 @@ body:before,body:after{animation:none!important}
     <details class="faq-item"><summary>How can I contact customer support?</summary><p>Email Zarihaus.in@gmail.com or call 8891237049.</p></details>
     <details class="faq-item"><summary>Are these products and prices final?</summary><p>Please confirm product availability and delivery charges with Zarihaus before completing your order.</p></details>
   </div>
-</section>
-
-<section id="privacy">
+</section><section id="privacy">
   <div class="reveal"><div class="eyebrow">Your information</div><h2>Privacy Policy</h2><p><strong>Demo policy — review and customise before publishing.</strong></p><p>This starter website does not include a server-side customer database or analytics system. The enquiry form prepares an email draft in your email app; it does not send it automatically. Your email provider may process the message if you choose to send it.</p><p>If you later add accounts, analytics, payment processing, cookies, or order storage, update this policy to explain what data is collected, why it is used, who receives it, how long it is retained, and how customers can request access or deletion. Publish accurate business contact details and obtain suitable legal advice for your business and location.</p></div>
-</section>
-
-<section id="terms" class="band">
+</section><section id="terms" class="band">
   <div class="reveal"><div class="eyebrow">Please read</div><h2>Terms & Conditions</h2><p><strong>Starter template — not legal advice.</strong></p><p>Product descriptions, availability, and prices shown here are examples and must be verified before use. An enquiry is not a confirmed order. Any real order should be confirmed with the customer, including the product, final price, delivery charges, payment method, and expected delivery time.</p><p>Before launching, add your actual rules for cancellations, returns, refunds, warranties, intellectual property, customer complaints, and applicable law. Do not publish terms that do not reflect how your business operates.</p></div>
-</section>
-
-<section id="security">
+</section><section id="security">
   <div class="reveal"><div class="eyebrow">Protecting customers</div><h2>Security & Trust</h2><p>This static HTML demo has no user accounts, payment gateway, or server-side order database. It cannot guarantee protection against every threat. For a real online store:</p><div class="cards"><article class="info-card"><h3>Secure Hosting</h3><p>Use HTTPS, keep your hosting platform and dependencies updated, and restrict access to the hosting account.</p></article><article class="info-card"><h3>Admin Protection</h3><p>Use a real server-side login, strong unique passwords, multi-factor authentication, role-based permissions, and rate limiting.</p></article><article class="info-card"><h3>Customer Safety</h3><p>Never store card details in this HTML file. Use a reputable payment provider and collect only the customer information you need.</p></article></div><div class="notice" style="margin-top:20px">Important: a password or admin panel built only into a public HTML file is not secure. Anyone can inspect or change browser-side code. Real authentication, product management, and order records require a secure backend.</div></div>
-</section>
-
-<section id="contact">
+</section><section id="contact">
   <div class="contact-grid reveal"><div><div class="eyebrow">Get in touch</div><h2>Let's Connect.</h2><p>Questions about a product or your enquiry? Reach out to the Zarihaus team.</p></div><div><p>Phone: <a href="tel:8891237049">8891237049</a></p><p>Email: <a href="mailto:Zarihaus.in@gmail.com">Zarihaus.in@gmail.com</a></p><a class="btn" href="mailto:Zarihaus.in@gmail.com?subject=Zarihaus%20Enquiry">Email Zarihaus →</a></div></div>
-</section>
+</section></div>
 </main>
 
 <footer>
@@ -441,6 +451,11 @@ body:before,body:after{animation:none!important}
   </div>
   <div class="copyright">© <span id="year"></span> Zarihaus. All rights reserved.</div>
 </footer>
+<nav class="tvbar" aria-label="Pages">
+  <a href="#shop" data-v="shop"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 0 1 6 0v2"/></svg>Shop</a>
+  <a href="#home" data-v="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>Home</a>
+  <a href="#info" data-v="info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>Information</a>
+</nav>
 
 <script>
 /* Zarihaus product catalogue */
@@ -670,5 +685,31 @@ document.getElementById("year").textContent=new Date().getFullYear();
  document.querySelectorAll('.product h3').forEach(h=>{if(h.dataset.letterMotion)return;const txt=h.textContent;h.textContent='';[...txt].forEach((ch,i)=>{const span=document.createElement('span');span.className='logo-letter';span.style.animationDelay=(i*.035)+'s';span.textContent=ch;h.appendChild(span)});h.dataset.letterMotion='1'});
 })();
 </script>
-<script>window.addEventListener("load",function(){var v=document.querySelector(".hero-video");if(!v||document.documentElement.classList.contains("lite"))return;v.src=v.getAttribute("data-src");var p=v.play();if(p&&p.catch)p.catch(function(){});});</script></body>
+<script>window.addEventListener("load",function(){var v=document.querySelector(".hero-video");if(!v||document.documentElement.classList.contains("lite"))return;v.src=v.getAttribute("data-src");var p=v.play();if(p&&p.catch)p.catch(function(){});});</script><script>
+(function(){
+var names=['home','shop','info'],views={home:document.getElementById('v-home'),shop:document.getElementById('v-shop'),info:document.getElementById('v-info')},links=document.querySelectorAll('.tvbar a');
+var alias={about:'home',reviews:'shop',products:'shop',benefits:'shop',faq:'info',privacy:'info',terms:'info',security:'info',contact:'info'};
+function show(){var h=location.hash.replace('#','');var n=names.indexOf(h)>=0?h:(alias[h]||'home');
+ names.forEach(function(k){views[k].classList.toggle('active',k===n)});
+ links.forEach(function(l){l.classList.toggle('on',l.dataset.v===n)});
+ var t=(names.indexOf(h)<0&&h)?document.getElementById(h):null;
+ if(t){setTimeout(function(){t.scrollIntoView()},30)}else{window.scrollTo(0,0)}
+ tick()}
+window.addEventListener('hashchange',show);
+var st=document.getElementById('stage'),sp=document.getElementById('spkr'),cs=document.querySelectorAll('.stage-copy'),ticking=false;
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function lerp(a,b,t){return a+(b-a)*Math.max(0,Math.min(1,t))}
+function tick(){ticking=false;if(reduce||!st||!views.home.classList.contains('active'))return;
+ var r=st.getBoundingClientRect(),total=st.offsetHeight-window.innerHeight,p=Math.max(0,Math.min(1,-r.top/total));
+ var vw=window.innerWidth/100;
+ var x=p<.3?lerp(34*vw*.9,0,p/.3):0, rot=p<.3?lerp(-14,0,p/.3):0, sc=p<.3?lerp(.9,1,p/.3):lerp(1,1.12,(p-.3)/.7);
+ var parts=p>.3&&p<.7?Math.sin((p-.3)/.4*Math.PI):0, wave=p>.55?Math.min(1,(p-.55)/.15):0, pulse=p>.55?1+.08*Math.abs(Math.sin(p*60)):1;
+ sp.style.setProperty('--x',x+'px');sp.style.setProperty('--r',rot+'deg');sp.style.setProperty('--s',sc);
+ sp.style.setProperty('--parts',parts.toFixed(2));sp.style.setProperty('--wave',wave.toFixed(2));sp.style.setProperty('--pulse',pulse.toFixed(3));
+ var idx=p<.25?0:p<.5?1:p<.78?2:3;cs.forEach(function(c,i){c.classList.toggle('on',i===idx)})}
+window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(tick)}},{passive:true});
+window.addEventListener('resize',tick);
+cs[0]&&cs[0].classList.add('on');show();
+})();
+</script></body>
 </html>
